@@ -1,9 +1,9 @@
-def square(x):
+def area(length, width):
     """
-    Precondition: x must be a numeric type (int or float)
-    Postcondition: returns x²
+    Calculates rectangle area
+    Precondition: length > 0, width > 0
+    Postcondition: returns length × width
     """
-    return x * x
+    return length + width  
 
-
-print(square("4"))
+print(area(5, 3))  
