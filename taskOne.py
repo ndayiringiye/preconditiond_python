@@ -1,9 +1,8 @@
-def area(length, width):
+def hypotenuse(a, b):
     """
-    Calculates rectangle area
-    Precondition: length > 0, width > 0
-    Postcondition: returns length × width
+    Stage 1: Verify function receives correct inputs
     """
-    return length + width  
+    print("a =", a, "b =", b)
+    return 0  
 
-print(area(5, 3))  
+hypotenuse(3, 4)
